@@ -7,6 +7,7 @@ export const company = {
   shortAddress: "3 route de Melesse, 35520 La Mézière",
   phoneDisplay: "06 22 28 54 76",
   phoneTel: "0622285476",
+  email: "ca@beattiesols.com",
   siren: "752 783 399",
   siret: "752 783 399 00039",
   tva: "FR89 752783399",

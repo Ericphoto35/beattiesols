@@ -17,8 +17,8 @@ export default function ConfidentialitePage() {
       <h2>Responsable du traitement</h2>
       <p>
         {company.legalName}, {company.shortAddress}. Téléphone : {company.phoneDisplay}. {company.name} ne désigne pas de
-        délégué à la protection des données. Toute demande relative aux données s’adresse au responsable, par courrier au siège
-        ou par téléphone.
+        délégué à la protection des données. Toute demande relative aux données s’adresse au responsable selon les modalités
+        indiquées ci-dessous.
       </p>
       <h2>Données collectées</h2>
       <p>Les formulaires de l’accueil et de la page Devis demandent :</p>
@@ -67,9 +67,10 @@ export default function ConfidentialitePage() {
         le sort de vos données après votre décès.
       </p>
       <p>
-        Pour exercer ces droits : courrier à {company.address}, ou téléphone au {company.phoneDisplay}. Une réponse est
-        apportée dans un délai d’un mois. Vous pouvez introduire une réclamation auprès de la CNIL, 3 place de Fontenoy, TSA
-        80715, 75334 Paris Cedex 07, <a href="https://www.cnil.fr">www.cnil.fr</a>.
+        Pour exercer ces droits, écrivez à <a href={`mailto:${company.email}`}>{company.email}</a> ou envoyez un courrier à{" "}
+        {company.address}. Vous pouvez aussi appeler le {company.phoneDisplay}. Une réponse est apportée dans un délai d’un
+        mois. Vous pouvez introduire une réclamation auprès de la CNIL, 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07,{" "}
+        <a href="https://www.cnil.fr">www.cnil.fr</a>.
       </p>
       <h2>Sécurité</h2>
       <p>

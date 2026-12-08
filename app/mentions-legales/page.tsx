@@ -26,6 +26,9 @@ export default function MentionsLegalesPage() {
       <p>
         Téléphone : <a href={`tel:${company.phoneTel}`}>{company.phoneDisplay}</a>.
       </p>
+      <p>
+        E-mail : <a href={`mailto:${company.email}`}>{company.email}</a>.
+      </p>
       <h2>Directeur de la publication</h2>
       <p>
         {company.director}, {company.directorRole}.

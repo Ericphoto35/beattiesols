@@ -16,9 +16,13 @@ export const company = {
   director: "Anthony Beattie",
   directorRole: "gérant",
   host: {
-    name: "Hostinger International Ltd.",
-    address: "61 Lordou Vironos Street, 6023 Larnaca, Chypre",
-    url: "https://www.hostinger.fr",
+    name: "Vercel Inc.",
+    address: "440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis",
+    url: "https://vercel.com",
+  },
+  dataProcessor: {
+    name: "ENE SOLUTIONS",
+    url: "https://www.enesolutions.fr/",
   },
   analyticsId: "G-CYK8ZF6T49",
   vimeoSrc: "https://player.vimeo.com/video/168791578?dnt=1&autoplay=0&controls=1&loop=0&playsinline=1",

@@ -44,7 +44,9 @@ export default function ConfidentialitePage() {
       </ul>
       <h2>Destinataires</h2>
       <p>
-        Les messages sont destinés à {company.name}, pour le traitement des demandes. Ils ne sont ni vendus ni cédés. Google
+        {company.name} traite les demandes de contact et de devis.{" "}
+        <a href={company.dataProcessor.url}>{company.dataProcessor.name}</a> intervient pour son compte comme sous-traitant.{" "}
+        {company.host.name} fournit l’hébergement du site et traite les données techniques nécessaires à ce service. Google
         (Analytics et Maps) et Vimeo ne reçoivent des données techniques que si vous avez accepté le service correspondant.
       </p>
       <h2>Transferts hors de l’Union européenne</h2>
